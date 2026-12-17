@@ -64,8 +64,8 @@ const publications = [
     conferenceLink: "",
     location: "",
     citeAfterLink: " ",
-    additionalLink: "",
-    additionalLinkText: "",
+    additionalLink: "https://dl.acm.org/doi/abs/10.1145/3767308.3835767",
+    additionalLinkText: "https://dl.acm.org/doi/abs/10.1145/3767308.3835767",
     pdf: "",
   },
   {
